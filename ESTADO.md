@@ -7,7 +7,7 @@
 - Alojamiento: GitHub Pages (gratis, sin mantenimiento). Oracle se deja para cuando haga falta un servidor
   propio (Nakama, clasificaciones, online).
 - Responsable en las políticas: STARVING GAMES (no Cukiti).
-- Correo de contacto: hueco por ahora (sale en rojo como `[correo del estudio]`).
+- Correo de contacto: developercukiti@gmail.com (puesto el 30-10-2026).
 
 ## Hecho
 - 34 páginas (17 en español y 17 en inglés) generadas con `tools/construir.py` desde `tools/contenido.py`.
@@ -19,9 +19,8 @@
   enlaces rotos.
 
 ## Falta (la web ya está publicada)
-1. **Correo del estudio** → `CORREO` en `tools/contenido.py`.
-2. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
-3. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
+1. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
+2. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
    postal en los términos; añadirlas si el usuario lo quiere.
 
 ## Compromisos que la política de Dyeflow pide al juego
