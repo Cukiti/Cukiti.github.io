@@ -1,0 +1,5 @@
+# app-ads.txt de STARVING GAMES
+# Autoriza a quien puede vender anuncios en nuestros juegos.
+# Cuando tengas la cuenta de AdMob, quita la almohadilla de la línea de abajo
+# y cambia pub-0000000000000000 por tu ID de editor (AdMob > Ajustes > Información de la cuenta).
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

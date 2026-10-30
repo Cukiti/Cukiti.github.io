@@ -1,0 +1,38 @@
+# Web de STARVING GAMES — Estado
+
+**Fase:** web lista en local (30-10-2026). No está publicada.
+
+## Decidido por el usuario (30-10-2026)
+- Secciones: portada, fichas de los seis juegos, novedades, prensa, contacto con preguntas frecuentes y políticas.
+- Alojamiento: GitHub Pages (gratis, sin mantenimiento). Oracle se deja para cuando haga falta un servidor
+  propio (Nakama, clasificaciones, online).
+- Responsable en las políticas: STARVING GAMES (no Cukiti).
+- Correo de contacto: hueco por ahora (sale en rojo como `[correo del estudio]`).
+
+## Hecho
+- 34 páginas (17 en español y 17 en inglés) generadas con `tools/construir.py` desde `tools/contenido.py`.
+- Política de privacidad de Dyeflow puesta al día con lo decidido el 30-10: anuncios recompensados opcionales
+  de AdMob, compra «Quitar anuncios» por Google Play, consentimiento en Europa y público infantil.
+- Página de borrado de datos con los pasos, qué se borra, qué se conserva y plazos (lo que pide Google Play).
+- `app-ads.txt` preparado con la línea de AdMob comentada hasta tener el ID de editor.
+- Probado en el navegador en escritorio (1366 px) y móvil (375 px): sin desplazamiento horizontal y sin
+  enlaces rotos.
+
+## Falta antes de publicar
+1. **Correo del estudio** → `CORREO` en `tools/contenido.py`.
+2. **Permiso para publicar**: crear el repositorio `Cukiti.github.io` y subirlo (ver README).
+3. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
+4. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
+   postal en los términos; añadirlas si el usuario lo quiere.
+
+## Compromisos que la política de Dyeflow pide al juego
+La política describe cómo funcionará Dyeflow con anuncios; el juego tiene que cumplirlo al implementarlos:
+- Opción en Ajustes para cambiar el consentimiento de anuncios (formulario UMP de Google).
+- Botón «Restaurar compras» (lo menciona la página de contacto).
+- Anuncios no personalizados y aptos para familias si juega un menor (según la edad que se declare en Play Console).
+- Internet solo para anuncios y compra; sin analítica propia.
+Si algo de esto cambia, hay que cambiar la política antes de publicar la actualización.
+
+## Más adelante
+- Reto del día y clasificaciones en la web, página para apuntarse a las pruebas cerradas.
+- Políticas propias de cada juego cuando se publique (Colmadón con online necesitará la suya).
