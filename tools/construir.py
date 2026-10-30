@@ -64,6 +64,11 @@ T = {  # Textos cortos de la interfaz
     "hueco": {"es": "[correo del estudio]", "en": "[studio email]"},
     "volver": {"es": "Volver al inicio", "en": "Back to home"},
     "jugar": {"es": "Jugar ahora", "en": "Play now"},
+    "kofi": {"es": "Invítanos a un café", "en": "Buy us a coffee"},
+    "kofi_nota": {
+        "es": "Nuestros juegos en la web son gratis y sin anuncios. Si te gustan, puedes apoyarnos.",
+        "en": "Our web games are free and ad-free. If you enjoy them, you can support us.",
+    },
     "jugar_navegador": {"es": "Jugar en el navegador", "en": "Play in your browser"},
     "pantalla_completa": {"es": "Pantalla completa", "en": "Fullscreen"},
     "jugar_nota": {
@@ -94,6 +99,13 @@ def rel(desde, hasta):
 
 def url(pid, lang, desde):
     return rel(desde, RUTAS[pid][LANGS.index(lang)])
+
+
+def boton_kofi(lang, clase="boton kofi"):
+    """Enlace normal (sin el widget de Ko-fi) para no cargar scripts de terceros."""
+    if not C.KOFI:
+        return ""
+    return f'<a class="{clase}" href="{esc(C.KOFI)}" rel="noopener" target="_blank">☕ {T["kofi"][lang]}</a>'
 
 
 def correo(lang):
@@ -207,6 +219,7 @@ def pagina(pid, lang, titulo, cuerpo, descripcion=None, clase=""):
 </main>
 <footer class="pie">
   <p class="pie-marca"><img src="{raiz}img/marca/icono_192.png" alt="" width="32" height="32"> STARVING GAMES · <span>{C.LEMA[lang]}</span></p>
+  {f'<p class="pie-kofi">{boton_kofi(lang, "kofi-enlace")}</p>' if C.KOFI else ''}
   <p class="pie-legal">{pie_legal}</p>
   <p class="pie-nota">{T["sin_cookies"][lang]} · <a href="{url('contacto', lang, ruta)}">{T["contacto"][lang]}</a> · © 2026 STARVING GAMES</p>
 </footer>
@@ -458,6 +471,7 @@ def p_juego(juego, lang):
 {reproductor(juego, lang, ruta)}
 <section class="envoltura">
   {galeria}
+  {f'<aside class="apoyo"><p>{T["kofi_nota"][lang]}</p>{boton_kofi(lang)}</aside>' if C.KOFI else ''}
   <h2>{T['politicas'][lang]}</h2>
   <p class="enlaces-politicas">{' · '.join(politicas)}</p>
 </section>"""
@@ -574,6 +588,7 @@ def p_contacto(lang):
   <h1>{T['contacto'][lang]}</h1>
   <p class="entradilla">{'¿Dudas, errores, prensa o ideas? Escríbenos y te respondemos lo antes posible.' if es else 'Questions, bugs, press or ideas? Write to us and we will get back to you as soon as we can.'}</p>
   <p class="correo-grande">{correo(lang)}</p>
+  {f'<aside class="apoyo"><p>{T["kofi_nota"][lang]}</p>{boton_kofi(lang)}</aside>' if C.KOFI else ''}
   <p class="nota">{'Para pedir que borremos tus datos, sigue' if es else 'To ask us to delete your data, follow'} <a href="{url('borrar', lang, ruta)}">{esc(C.LEGAL['borrar'][lang]['titulo'])}</a>.</p>
   <h2>{'Preguntas frecuentes' if es else 'FAQ'}</h2>
   <div class="faq">{faq}</div>

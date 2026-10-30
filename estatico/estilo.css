@@ -245,3 +245,10 @@ main { min-height: 60vh; }
 .reproductor-barra .boton { cursor: pointer; }
 [hidden] { display: none !important; }
 section[id], article[id] { scroll-margin-top: 110px; }
+
+/* Apoyo voluntario (Ko-fi) */
+.apoyo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; background: var(--noche-2); border: 3px dashed var(--naranja); padding: 14px 18px; margin: 28px 0 0; }
+.apoyo p { margin: 0; color: var(--texto-suave); flex: 1 1 280px; }
+.boton.kofi { background: var(--naranja); border-color: var(--naranja); color: var(--noche); }
+.boton.kofi:hover { background: var(--oro); border-color: var(--oro); color: var(--noche); }
+.pie-kofi a { color: var(--naranja); font-weight: 700; }
