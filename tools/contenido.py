@@ -32,7 +32,7 @@ JUEGOS = [
         "nombre": "Dyeflow",
         "estado": "desarrollo",
         "tiendas": {"Google Play": None},
-        "formato": {"es": "Móvil · horizontal · un jugador", "en": "Mobile · landscape · single player"},
+        "formato": {"es": "Móvil y navegador · horizontal · un jugador", "en": "Mobile & browser · landscape · single player"},
         "genero": {"es": "Puzle de arena y líquidos", "en": "Sand & liquid puzzle"},
         "corto": {
             "es": "Excava canales en la arena y guía los líquidos de colores hasta sus vasos. Por el camino se mezclan.",
@@ -59,6 +59,7 @@ JUEGOS = [
         "imagenes": ["{lang}_2.png", "{lang}_3.png", "{lang}_4.png", "{lang}_1.png"],
         "vertical": False,
         "privacidad": True,
+        "web": True,  # se juega en la ficha; exportar con tools/exportar_juego_web.py
     },
 ]
 
@@ -72,6 +73,17 @@ ESTADOS = {
 # --- Novedades (la más reciente arriba) -------------------------------------
 
 NOVEDADES = [
+    {
+        "fecha": "2026-10-30",
+        "titulo": {"es": "Juega a Dyeflow en el navegador", "en": "Play Dyeflow in your browser"},
+        "texto": {
+            "es": "Dyeflow ya se puede jugar entero en la web, gratis y sin anuncios: los 22 niveles, el modo sin fin "
+                  "y el reto del día. En el PC con el ratón y en el móvil con el dedo.",
+            "en": "Dyeflow can now be played in full on the web, free and ad-free: all 22 levels, endless mode and the "
+                  "daily challenge. With a mouse on PC or your finger on mobile.",
+        },
+        "juego": "dyeflow",
+    },
     {
         "fecha": "2026-10-30",
         "titulo": {"es": "Abrimos la web del estudio", "en": "The studio website is live"},
@@ -158,6 +170,11 @@ se piden como no personalizados y con contenido apto para familias.</li>
 pago: Google Play solo le confirma al juego que la compra existe para activarla. Si cambias de móvil, puedes
 recuperarla con la misma cuenta de Google Play.</p>
 
+<h2>Versión para navegador</h2>
+<p>En <a href="{URL_JUGAR}">nuestra web</a> puedes jugar a Dyeflow sin instalar nada. Esa versión no tiene
+anuncios ni compras: tu progreso y tus ajustes se guardan en el almacenamiento de tu navegador y solo en él. Se
+borran al borrar los datos de navegación de este sitio.</p>
+
 <h2>Conexión a internet</h2>
 <p>Dyeflow solo usa internet para los anuncios y la compra. Todos los niveles, el modo sin fin y el reto del día
 funcionan sin conexión.</p>
@@ -219,6 +236,11 @@ non-personalized and family-friendly.</li>
 <p>The purchase is handled by <strong>Google Play</strong>. We don't receive your name, email or payment details:
 Google Play only tells the game that the purchase exists so it can be unlocked. If you change phones, you can
 restore it with the same Google Play account.</p>
+
+<h2>Browser version</h2>
+<p>On <a href="{URL_JUGAR}">our website</a> you can play Dyeflow without installing anything. That version has
+no ads or purchases: your progress and settings are saved in your browser's storage and nowhere else. They are
+removed when you clear this site's browsing data.</p>
 
 <h2>Internet connection</h2>
 <p>Dyeflow only uses the internet for ads and the purchase. All levels, the endless mode and the daily challenge

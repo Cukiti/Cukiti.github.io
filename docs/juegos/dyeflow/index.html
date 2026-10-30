@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../img/marca/icono_32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../../img/marca/icono_192.png">
 <link rel="apple-touch-icon" href="../../img/marca/icono_180.png">
-<link rel="stylesheet" href="../../estilo.css">
+<link rel="stylesheet" href="../../estilo.css?v=3f421eb2">
 </head>
 <body class="">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -33,12 +33,50 @@
   <div class="ficha-texto">
     <p class="meta"><span class="estado naranja">En desarrollo</span> <span>Puzle de arena y líquidos</span></p>
     <h1>Dyeflow</h1>
-    <p class="formato">Móvil · horizontal · un jugador</p>
+    <p class="formato">Móvil y navegador · horizontal · un jugador</p>
     <p class="entradilla">Excava canales en la arena y guía los líquidos de colores hasta sus vasos. Por el camino se mezclan.</p>
     <p>Dibuja túneles con el dedo y deja que la gravedad haga el resto: el rojo y el azul se juntan en morado, el amarillo y el azul en verde, y el barro lo estropea todo. Cada vaso pide su color.</p><p>22 niveles con compuertas, desagües y charcas escondidas, un modo sin fin con oleadas y un reto del día con el mismo mapa para todo el mundo.</p><p>Será gratis. Los anuncios son siempre opcionales: solo ves uno si quieres una pista o una vida extra. Nunca entre niveles.</p>
+    <div class="acciones"><a class="boton principal" href="#jugar">▶ Jugar en el navegador</a></div>
     <div class="tiendas"><span class="boton tienda apagado">Google Play · pronto</span></div>
   </div>
 </article>
+<section class="envoltura" id="jugar" aria-labelledby="t-jugar">
+  <h2 id="t-jugar">Jugar en el navegador</h2>
+  <div class="reproductor" data-src="../../jugar/dyeflow/index.html" data-titulo="Dyeflow">
+    <img src="../../img/juegos/dyeflow/es_1.webp" alt="" loading="lazy">
+    <button type="button" class="boton principal jugar-boton">▶ Jugar ahora</button>
+  </div>
+  <div class="reproductor-barra">
+    <p class="nota">Gratis y sin anuncios. Funciona en el navegador del PC y del móvil (mejor en horizontal). La primera vez descarga unos 44 MB; tu progreso se guarda en este navegador.</p>
+    <button type="button" class="boton completa" hidden>⛶ Pantalla completa</button>
+  </div>
+</section>
+<script>
+(function () {
+  var caja = document.querySelector('.reproductor');
+  var completa = document.querySelector('.reproductor-barra .completa');
+  caja.querySelector('.jugar-boton').addEventListener('click', function () {
+    var marco = document.createElement('iframe');
+    marco.src = caja.dataset.src;
+    marco.title = caja.dataset.titulo;
+    marco.allow = 'fullscreen; autoplay; gamepad';
+    marco.addEventListener('load', function () { marco.focus({ preventScroll: true }); });
+    caja.replaceChildren(marco);
+    caja.classList.add('activo');
+    caja.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (caja.requestFullscreen) completa.hidden = false;
+    if (window.matchMedia('(max-width: 760px)').matches && caja.requestFullscreen) {
+      caja.requestFullscreen().catch(function () {});
+    }
+  });
+  completa.addEventListener('click', function () {
+    caja.requestFullscreen().then(function () {
+      if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {});
+    }).catch(function () {});
+    var marco = caja.querySelector('iframe'); if (marco) marco.focus({ preventScroll: true });
+  });
+})();
+</script>
 <section class="envoltura">
   <div class="galeria "><a href="../../img/juegos/dyeflow/es_3.webp"><img src="../../img/juegos/dyeflow/es_3.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a><a href="../../img/juegos/dyeflow/es_4.webp"><img src="../../img/juegos/dyeflow/es_4.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a><a href="../../img/juegos/dyeflow/es_1.webp"><img src="../../img/juegos/dyeflow/es_1.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a></div>
   <h2>Políticas</h2>

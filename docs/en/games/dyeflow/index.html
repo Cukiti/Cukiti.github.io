@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../../img/marca/icono_32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../../../img/marca/icono_192.png">
 <link rel="apple-touch-icon" href="../../../img/marca/icono_180.png">
-<link rel="stylesheet" href="../../../estilo.css">
+<link rel="stylesheet" href="../../../estilo.css?v=3f421eb2">
 </head>
 <body class="">
 <a class="saltar" href="#contenido">Skip to content</a>
@@ -33,12 +33,50 @@
   <div class="ficha-texto">
     <p class="meta"><span class="estado naranja">In development</span> <span>Sand &amp; liquid puzzle</span></p>
     <h1>Dyeflow</h1>
-    <p class="formato">Mobile · landscape · single player</p>
+    <p class="formato">Mobile &amp; browser · landscape · single player</p>
     <p class="entradilla">Dig channels through the sand and guide colored liquids to their jars. They mix along the way.</p>
     <p>Draw tunnels with your finger and let gravity do the rest: red and blue blend into purple, yellow and blue into green, and mud ruins everything. Every jar wants its own color.</p><p>22 levels with gates, drains and hidden pools, an endless mode with waves and a daily challenge with the same map for everyone.</p><p>It will be free. Ads are always optional: you only watch one if you want a hint or an extra life. Never between levels.</p>
+    <div class="acciones"><a class="boton principal" href="#jugar">▶ Play in your browser</a></div>
     <div class="tiendas"><span class="boton tienda apagado">Google Play · soon</span></div>
   </div>
 </article>
+<section class="envoltura" id="jugar" aria-labelledby="t-jugar">
+  <h2 id="t-jugar">Play in your browser</h2>
+  <div class="reproductor" data-src="../../../jugar/dyeflow/index.html" data-titulo="Dyeflow">
+    <img src="../../../img/juegos/dyeflow/en_1.webp" alt="" loading="lazy">
+    <button type="button" class="boton principal jugar-boton">▶ Play now</button>
+  </div>
+  <div class="reproductor-barra">
+    <p class="nota">Free and ad-free. Works in desktop and mobile browsers (best in landscape). The first time it downloads about 44 MB; your progress is saved in this browser.</p>
+    <button type="button" class="boton completa" hidden>⛶ Fullscreen</button>
+  </div>
+</section>
+<script>
+(function () {
+  var caja = document.querySelector('.reproductor');
+  var completa = document.querySelector('.reproductor-barra .completa');
+  caja.querySelector('.jugar-boton').addEventListener('click', function () {
+    var marco = document.createElement('iframe');
+    marco.src = caja.dataset.src;
+    marco.title = caja.dataset.titulo;
+    marco.allow = 'fullscreen; autoplay; gamepad';
+    marco.addEventListener('load', function () { marco.focus({ preventScroll: true }); });
+    caja.replaceChildren(marco);
+    caja.classList.add('activo');
+    caja.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (caja.requestFullscreen) completa.hidden = false;
+    if (window.matchMedia('(max-width: 760px)').matches && caja.requestFullscreen) {
+      caja.requestFullscreen().catch(function () {});
+    }
+  });
+  completa.addEventListener('click', function () {
+    caja.requestFullscreen().then(function () {
+      if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {});
+    }).catch(function () {});
+    var marco = caja.querySelector('iframe'); if (marco) marco.focus({ preventScroll: true });
+  });
+})();
+</script>
 <section class="envoltura">
   <div class="galeria "><a href="../../../img/juegos/dyeflow/en_3.webp"><img src="../../../img/juegos/dyeflow/en_3.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a><a href="../../../img/juegos/dyeflow/en_4.webp"><img src="../../../img/juegos/dyeflow/en_4.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a><a href="../../../img/juegos/dyeflow/en_1.webp"><img src="../../../img/juegos/dyeflow/en_1.webp" alt="Dyeflow" width="1280" height="720" loading="lazy" decoding="async"></a></div>
   <h2>Policies</h2>

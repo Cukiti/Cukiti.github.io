@@ -20,6 +20,11 @@
 - Probado en el navegador en escritorio (1366 px) y móvil (375 px): sin desplazamiento horizontal y sin
   enlaces rotos.
 
+- **Dyeflow jugable en la web** (30-10-2026, decisión del usuario: juego completo): botón «Jugar» en la ficha que
+  carga el juego en un recuadro 16:9 con pantalla completa. Exportado con `tools/exportar_juego_web.py` desde el
+  commit indicado en `juegos_web/dyeflow/VERSION.txt` (44 MB). Probado en escritorio y móvil: menú, nivel 1 superado
+  y progreso guardado en el navegador. La política de Dyeflow explica la versión web (sin anuncios ni compras).
+
 ## Falta (la web ya está publicada)
 1. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
 2. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección

@@ -5,6 +5,7 @@
 Lee los textos de tools/contenido.py, las imágenes de fuentes/ y copia estatico/ tal cual.
 Todos los enlaces son relativos, así que la web funciona en cualquier dirección.
 """
+import hashlib
 import html
 import shutil
 from pathlib import Path
@@ -62,9 +63,21 @@ T = {  # Textos cortos de la interfaz
     "privacidad_de": {"es": "Privacidad de", "en": "Privacy –"},
     "hueco": {"es": "[correo del estudio]", "en": "[studio email]"},
     "volver": {"es": "Volver al inicio", "en": "Back to home"},
+    "jugar": {"es": "Jugar ahora", "en": "Play now"},
+    "jugar_navegador": {"es": "Jugar en el navegador", "en": "Play in your browser"},
+    "pantalla_completa": {"es": "Pantalla completa", "en": "Fullscreen"},
+    "jugar_nota": {
+        "es": "Gratis y sin anuncios. Funciona en el navegador del PC y del móvil (mejor en horizontal). "
+              "La primera vez descarga unos {MB} MB; tu progreso se guarda en este navegador.",
+        "en": "Free and ad-free. Works in desktop and mobile browsers (best in landscape). "
+              "The first time it downloads about {MB} MB; your progress is saved in this browser.",
+    },
 }
 
 TAMANOS = {}  # ruta de imagen generada -> (ancho, alto), para poner width/height en las etiquetas
+
+# Huella del CSS para que los navegadores no usen una copia vieja tras cada cambio.
+VERSION_CSS = hashlib.md5((RAIZ / "estatico/estilo.css").read_bytes()).hexdigest()[:8]
 
 ESTADO_CLASE = {"disponible": "cian", "prueba": "oro", "desarrollo": "naranja", "concepto": "morado"}
 
@@ -180,7 +193,7 @@ def pagina(pid, lang, titulo, cuerpo, descripcion=None, clase=""):
 {extra}<link rel="icon" type="image/png" sizes="32x32" href="{raiz}img/marca/icono_32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{raiz}img/marca/icono_192.png">
 <link rel="apple-touch-icon" href="{raiz}img/marca/icono_180.png">
-<link rel="stylesheet" href="{raiz}estilo.css">
+<link rel="stylesheet" href="{raiz}estilo.css?v={VERSION_CSS}">
 </head>
 <body class="{clase}">
 <a class="saltar" href="#contenido">{T["saltar"][lang]}</a>
@@ -250,7 +263,8 @@ def tarjetas_juegos(lang, ruta):
     <p class="meta">{etiqueta_estado(j, lang)} <span>{esc(j['genero'][lang])}</span></p>
     <h3><a href="{enlace}">{esc(j['nombre'])}</a></h3>
     <p>{esc(j['corto'][lang])}</p>
-    <p class="plataformas">{' · '.join(j['tiendas'])}</p>
+    <p class="plataformas">{' · '.join((['Web'] if j.get('web') else []) + list(j['tiendas']))}</p>
+    {f'<a class="boton principal pequeno" href="{enlace}#jugar">▶ {T["jugar"][lang]}</a>' if j.get('web') else ''}
   </div>
 </article>""")
     return f'<div class="rejilla">{"".join(tarjetas)}</div>'
@@ -294,6 +308,7 @@ def rellenar_legal(texto, lang, ruta):
     reemplazos = {
         "{CORREO}": correo(lang),
         "{URL_BORRAR}": url("borrar", lang, ruta),
+        "{URL_JUGAR}": url("juego_dyeflow", lang, ruta) + "#jugar",
         "{URL_ANUNCIOS}": url("anuncios", lang, ruta),
         "{URL_APPADS}": rel(ruta, "app-ads.txt"),
         "{GOOGLE_PRIV}": C.GOOGLE_PRIV,
@@ -361,6 +376,53 @@ def p_juegos(lang):
     escribir("juegos", lang, pagina("juegos", lang, T["juegos"][lang], cuerpo, intro))
 
 
+def reproductor(juego, lang, ruta):
+    """Recuadro con el juego web. El juego solo se descarga al pulsar «Jugar»."""
+    if not juego.get("web"):
+        return ""
+    carpeta = RAIZ / "juegos_web" / juego["slug"]
+    mb = round(sum(f.stat().st_size for f in carpeta.iterdir()) / 1e6)
+    juego_url = rel(ruta, f"jugar/{juego['slug']}/index.html")
+    portada = rel(ruta, imagen_juego(juego["slug"], juego["imagenes"][-1], lang))
+    return f"""<section class="envoltura" id="jugar" aria-labelledby="t-jugar">
+  <h2 id="t-jugar">{T['jugar_navegador'][lang]}</h2>
+  <div class="reproductor" data-src="{juego_url}" data-titulo="{esc(juego['nombre'])}">
+    <img src="{portada}" alt="" loading="lazy">
+    <button type="button" class="boton principal jugar-boton">▶ {T['jugar'][lang]}</button>
+  </div>
+  <div class="reproductor-barra">
+    <p class="nota">{T['jugar_nota'][lang].replace('{MB}', str(mb))}</p>
+    <button type="button" class="boton completa" hidden>⛶ {T['pantalla_completa'][lang]}</button>
+  </div>
+</section>
+<script>
+(function () {{
+  var caja = document.querySelector('.reproductor');
+  var completa = document.querySelector('.reproductor-barra .completa');
+  caja.querySelector('.jugar-boton').addEventListener('click', function () {{
+    var marco = document.createElement('iframe');
+    marco.src = caja.dataset.src;
+    marco.title = caja.dataset.titulo;
+    marco.allow = 'fullscreen; autoplay; gamepad';
+    marco.addEventListener('load', function () {{ marco.focus({{ preventScroll: true }}); }});
+    caja.replaceChildren(marco);
+    caja.classList.add('activo');
+    caja.scrollIntoView({{ block: 'center', behavior: 'smooth' }});
+    if (caja.requestFullscreen) completa.hidden = false;
+    if (window.matchMedia('(max-width: 760px)').matches && caja.requestFullscreen) {{
+      caja.requestFullscreen().catch(function () {{}});
+    }}
+  }});
+  completa.addEventListener('click', function () {{
+    caja.requestFullscreen().then(function () {{
+      if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function () {{}});
+    }}).catch(function () {{}});
+    var marco = caja.querySelector('iframe'); if (marco) marco.focus({{ preventScroll: true }});
+  }});
+}})();
+</script>"""
+
+
 def p_juego(juego, lang):
     pid = f"juego_{juego['slug']}"
     ruta = RUTAS[pid][LANGS.index(lang)]
@@ -389,9 +451,11 @@ def p_juego(juego, lang):
     <p class="formato">{esc(juego['formato'][lang])}</p>
     <p class="entradilla">{esc(juego['corto'][lang])}</p>
     {parrafos}
+    {f'<div class="acciones"><a class="boton principal" href="#jugar">▶ {T["jugar_navegador"][lang]}</a></div>' if juego.get('web') else ''}
     {botones_tienda(juego, lang)}
   </div>
 </article>
+{reproductor(juego, lang, ruta)}
 <section class="envoltura">
   {galeria}
   <h2>{T['politicas'][lang]}</h2>
@@ -555,6 +619,9 @@ def main():
         p_prensa(lang)
         p_contacto(lang)
     p_404()
+    for juego in C.JUEGOS:
+        if juego.get("web"):
+            shutil.copytree(RAIZ / "juegos_web" / juego["slug"], SALIDA / "jugar" / juego["slug"])
     if SITIO:
         urls = "".join(f"<url><loc>{SITIO}/{r}</loc></url>" for par in RUTAS.values() for r in par)
         (SALIDA / "sitemap.xml").write_text(

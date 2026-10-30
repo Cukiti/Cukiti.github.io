@@ -9,8 +9,11 @@ externos. Pensada para **GitHub Pages** (publica la carpeta `docs/`).
 1. Textos, juegos, novedades y políticas: `tools/contenido.py`.
 2. Estilo: `estatico/estilo.css`. Archivos de la raíz (`app-ads.txt`, `robots.txt`): `estatico/`.
 3. Capturas nuevas de un juego: añádelas a `tools/traer_fuentes.py` y ejecuta `python tools/traer_fuentes.py`.
-4. Genera la web: `python tools/construir.py` (vuelve a crear `docs/` entera; no se edita a mano).
-5. Para verla: `python -m http.server 8765 -d docs` y abre http://127.0.0.1:8765/
+4. Juego jugable en la web: `python tools/exportar_juego_web.py dyeflow` exporta el **último commit** de Dyeflow
+   (sin tocar su carpeta) a `juegos_web/dyeflow/`. Vuelve a ejecutarlo cuando el juego tenga una versión nueva.
+   Sale sin hilos (GitHub Pages no permite las cabeceras que los necesitan) y sin anuncios ni compras.
+5. Genera la web: `python tools/construir.py` (vuelve a crear `docs/` entera; no se edita a mano).
+6. Para verla: `python -m http.server 8765 -d docs` y abre http://127.0.0.1:8765/
 
 ## Direcciones estables
 
