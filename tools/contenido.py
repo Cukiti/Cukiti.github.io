@@ -9,7 +9,7 @@ ESTUDIO = "STARVING GAMES"
 # Pon aquí el correo real antes de publicar (Google Play exige un contacto visible).
 CORREO = "developercukiti@gmail.com"
 # Enlace de Ko-fi para apoyo voluntario (por ejemplo https://ko-fi.com/starvinggames). Vacío = sin botón.
-KOFI = ""
+KOFI = "https://ko-fi.com/starvinggames"
 # Cuenta de desarrollador y web, para enlaces de tienda.
 ACTUALIZADO = {"es": "30 de octubre de 2026", "en": "October 30, 2026"}
 

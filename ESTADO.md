@@ -13,7 +13,8 @@
 
 - 30-10-2026: **la web se queda sin anuncios** (ni banners ni anuncios en el juego web). El dinero viene de
   Google Play (AdMob y «Quitar anuncios»); la web es escaparate de la marca. Posible más adelante: Dyeflow en
-  CrazyGames/Poki y un botón de Ko-fi, solo si el usuario lo pide.
+  CrazyGames/Poki, solo si el usuario lo pide.
+- 30-10-2026: botón de apoyo voluntario de Ko-fi (https://ko-fi.com/starvinggames) en Contacto, ficha de Dyeflow y pie; enlace simple, sin widget ni rastreadores.
 
 ## Hecho
 - Páginas en español e inglés generadas con `tools/construir.py` desde `tools/contenido.py`.
