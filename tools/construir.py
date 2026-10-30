@@ -350,9 +350,9 @@ def p_inicio(lang):
 
 def p_juegos(lang):
     ruta = RUTAS["juegos"][LANGS.index(lang)]
-    intro = ("Puzles, roguelites y juegos de mesa con sabor arcade. Estos son los juegos que estamos cocinando."
+    intro = ("Juegos con sabor arcade. Estos son los que estamos cocinando."
              if lang == "es" else
-             "Puzzles, roguelites and table games with an arcade flavor. These are the games we're cooking.")
+             "Games with an arcade flavor. These are the ones we're cooking.")
     cuerpo = f"""<section class="envoltura">
   <h1>{T['juegos'][lang]}</h1>
   <p class="entradilla">{intro}</p>

@@ -29,13 +29,6 @@ COPIAS = {
     JUEGOS / "Dyeflow/docs/tienda/capturas_en_1080/2_mezclas.png": "juegos/dyeflow/en_2.png",
     JUEGOS / "Dyeflow/docs/tienda/capturas_en_1080/3_compuerta.png": "juegos/dyeflow/en_3.png",
     JUEGOS / "Dyeflow/docs/tienda/capturas_en_1080/4_sin_fin.png": "juegos/dyeflow/en_4.png",
-    # Lumbra (vertical)
-    JUEGOS / "Lumbra/art/preview/resuelto.png": "juegos/lumbra/1.png",
-    JUEGOS / "Lumbra/art/preview/movil_muro.png": "juegos/lumbra/2.png",
-    # Castoff (maqueta)
-    JUEGOS / "Castoff/art/preview/mockup_gameplay_x3.png": "juegos/castoff/1.png",
-    # Colmadón
-    JUEGOS / "Colmadon/capturas/mesa_madera.png": "juegos/colmadon/1.png",
 }
 
 

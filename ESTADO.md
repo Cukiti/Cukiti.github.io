@@ -3,14 +3,16 @@
 **Fase:** publicada el 30-10-2026 en https://cukiti.github.io/ (repositorio público `Cukiti/Cukiti.github.io`, GitHub Pages desde `main/docs`).
 
 ## Decidido por el usuario (30-10-2026)
-- Secciones: portada, fichas de los seis juegos, novedades, prensa, contacto con preguntas frecuentes y políticas.
+- Secciones: portada, fichas de los juegos, novedades, prensa, contacto con preguntas frecuentes y políticas.
 - Alojamiento: GitHub Pages (gratis, sin mantenimiento). Oracle se deja para cuando haga falta un servidor
   propio (Nakama, clasificaciones, online).
 - Responsable en las políticas: STARVING GAMES (no Cukiti).
 - Correo de contacto: developercukiti@gmail.com (puesto el 30-10-2026).
 
+- 30-10-2026: el usuario quitó de la web Lumbra, Colmadón, Castoff y GreedyTower; quedan Dyeflow y Coinflung.
+
 ## Hecho
-- 34 páginas (17 en español y 17 en inglés) generadas con `tools/construir.py` desde `tools/contenido.py`.
+- Páginas en español e inglés generadas con `tools/construir.py` desde `tools/contenido.py`.
 - Política de privacidad de Dyeflow puesta al día con lo decidido el 30-10: anuncios recompensados opcionales
   de AdMob, compra «Quitar anuncios» por Google Play, consentimiento en Europa y público infantil.
 - Página de borrado de datos con los pasos, qué se borra, qué se conserva y plazos (lo que pide Google Play).
@@ -33,4 +35,4 @@ Si algo de esto cambia, hay que cambiar la política antes de publicar la actual
 
 ## Más adelante
 - Reto del día y clasificaciones en la web, página para apuntarse a las pruebas cerradas.
-- Políticas propias de cada juego cuando se publique (Colmadón con online necesitará la suya).
+- Políticas propias de cada juego cuando se publique.

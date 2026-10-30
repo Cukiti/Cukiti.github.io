@@ -61,105 +61,6 @@ JUEGOS = [
         "privacidad": True,
     },
     {
-        "slug": "lumbra",
-        "nombre": "Lumbra",
-        "estado": "desarrollo",
-        "tiendas": {"Google Play": None},
-        "formato": {"es": "Móvil · vertical · un jugador", "en": "Mobile · portrait · single player"},
-        "genero": {"es": "Puzle de sombras", "en": "Shadow puzzle"},
-        "corto": {
-            "es": "Mueve el farol y las piezas hasta que la sombra dibuje la silueta que buscas.",
-            "en": "Move the lantern and the blocks until their shadow draws the shape you're after.",
-        },
-        "largo": {
-            "es": [
-                "Una mazmorra, un farol y unas cuantas piedras. Coloca la luz en el hueco justo y la sombra formará "
-                "una llave, una puerta o algo que no esperabas.",
-                "Puzles cortos, tranquilos y pensados para jugar con una mano.",
-            ],
-            "en": [
-                "A dungeon, a lantern and a few stones. Put the light in the right spot and the shadow becomes a key, "
-                "a door or something you didn't expect.",
-                "Short, relaxed puzzles made to be played with one hand.",
-            ],
-        },
-        "imagenes": ["1.png", "2.png"],
-        "vertical": True,
-        "privacidad": False,
-    },
-    {
-        "slug": "colmadon",
-        "nombre": "Colmadón",
-        "estado": "desarrollo",
-        "tiendas": {"Steam": None, "Google Play": None},
-        "formato": {"es": "PC y móvil · por parejas · online", "en": "PC & mobile · teams of two · online"},
-        "genero": {"es": "Dominó de colmado", "en": "Corner-store dominoes"},
-        "corto": {
-            "es": "Dominó por parejas en un colmado, con aumentos que se acumulan y bebidas pagadas con lo que ganas.",
-            "en": "Team dominoes in a corner store, with stacking boosts and drinks bought with your winnings.",
-        },
-        "largo": {
-            "es": [
-                "Siéntate a la mesa con tu pareja, escucha a Don Fello y juega el dominó de siempre con un giro: "
-                "aumentos que cambian la mano y bebidas que compras con lo ganado.",
-                "Contra la máquina o con amigos en salas online.",
-            ],
-            "en": [
-                "Take a seat with your partner, listen to Don Fello and play classic dominoes with a twist: boosts that "
-                "change the hand and drinks you buy with your winnings.",
-                "Against the computer or with friends in online rooms.",
-            ],
-        },
-        "imagenes": ["1.png"],
-        "vertical": False,
-        "privacidad": False,
-    },
-    {
-        "slug": "castoff",
-        "nombre": "Castoff",
-        "estado": "concepto",
-        "tiendas": {"Steam": None, "Google Play": None},
-        "formato": {"es": "PC y móvil · un jugador", "en": "PC & mobile · single player"},
-        "genero": {"es": "Roguelite de hordas", "en": "Horde roguelite"},
-        "corto": {
-            "es": "Sobrevive a las hordas eligiendo cartas. Las que rechazas forman el jefe de la fase.",
-            "en": "Survive the hordes by picking cards. The ones you reject build the stage boss.",
-        },
-        "largo": {
-            "es": [
-                "Cada vez que subes de nivel eliges una carta y las otras van a la pila de descartes. Al final de la "
-                "fase, el jefe aparece con los poderes que no quisiste. Si lo vences, recuperas uno.",
-            ],
-            "en": [
-                "Every level-up you pick one card and the rest go to the discard pile. At the end of the stage the "
-                "boss shows up with the powers you turned down. Beat it and you get one back.",
-            ],
-        },
-        "imagenes": ["1.png"],
-        "vertical": False,
-        "privacidad": False,
-        "nota": {"es": "Maqueta del concepto", "en": "Concept mock-up"},
-    },
-    {
-        "slug": "greedytower",
-        "nombre": "GreedyTower",
-        "estado": "concepto",
-        "tiendas": {"Steam": None, "Google Play": None},
-        "formato": {"es": "PC y móvil · un jugador · clasificaciones", "en": "PC & mobile · single player · leaderboards"},
-        "genero": {"es": "Idle de torre física", "en": "Physics tower idle"},
-        "corto": {
-            "es": "Cada piso suma ingresos, pero la torre se tambalea. ¿Arriesgas un piso más o cobras?",
-            "en": "Every floor adds income, but the tower wobbles. Risk one more floor or cash out?",
-        },
-        "largo": {
-            "es": ["Apila, gana y decide cuándo parar antes de que todo se venga abajo."],
-            "en": ["Stack, earn and decide when to stop before it all comes crashing down."],
-        },
-        "imagenes": [],
-        "vertical": False,
-        "privacidad": False,
-    },
-    {
         "slug": "coinflung",
         "nombre": "Coinflung",
         "estado": "concepto",
@@ -514,7 +415,7 @@ LEGAL["borrar"] = {
         ],
         "cuerpo": """
 <p>Esta página explica cómo pedir que se borren tu cuenta y tus datos de cualquier juego de
-<strong>STARVING GAMES</strong> (desarrollador de Dyeflow, Lumbra, Colmadón y otros).</p>
+<strong>STARVING GAMES</strong> (desarrollador de Dyeflow y Coinflung).</p>
 
 <h2>1. Datos guardados en tu dispositivo</h2>
 <p>El progreso y los ajustes de nuestros juegos se guardan en tu móvil. Para borrarlos:</p>
@@ -556,7 +457,7 @@ tu cuenta de Google.</p>
         ],
         "cuerpo": """
 <p>This page explains how to request deletion of your account and data from any game by
-<strong>STARVING GAMES</strong> (developer of Dyeflow, Lumbra, Colmadón and others).</p>
+<strong>STARVING GAMES</strong> (developer of Dyeflow and Coinflung).</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Progress and settings in our games are stored on your phone. To delete them:</p>
