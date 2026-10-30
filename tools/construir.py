@@ -21,7 +21,7 @@ OTRO = {"es": "en", "en": "es"}
 
 # Dirección pública final (sin barra al final). Con ella se generan las etiquetas para
 # compartir en redes y el sitemap. Vacía mientras no se publique.
-SITIO = ""
+SITIO = "https://cukiti.github.io"
 
 # --- Rutas de cada página: id -> (ruta ES, ruta EN) ---------------------------
 

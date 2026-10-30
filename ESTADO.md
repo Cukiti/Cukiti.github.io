@@ -1,6 +1,6 @@
 # Web de STARVING GAMES — Estado
 
-**Fase:** web lista en local (30-10-2026). No está publicada.
+**Fase:** publicada el 30-10-2026 en https://cukiti.github.io/ (repositorio público `Cukiti/Cukiti.github.io`, GitHub Pages desde `main/docs`).
 
 ## Decidido por el usuario (30-10-2026)
 - Secciones: portada, fichas de los seis juegos, novedades, prensa, contacto con preguntas frecuentes y políticas.
@@ -18,11 +18,10 @@
 - Probado en el navegador en escritorio (1366 px) y móvil (375 px): sin desplazamiento horizontal y sin
   enlaces rotos.
 
-## Falta antes de publicar
+## Falta (la web ya está publicada)
 1. **Correo del estudio** → `CORREO` en `tools/contenido.py`.
-2. **Permiso para publicar**: crear el repositorio `Cukiti.github.io` y subirlo (ver README).
-3. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
-4. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
+2. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
+3. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
    postal en los términos; añadirlas si el usuario lo quiere.
 
 ## Compromisos que la política de Dyeflow pide al juego
