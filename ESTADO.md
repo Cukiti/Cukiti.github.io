@@ -30,7 +30,7 @@
   commit indicado en `juegos_web/dyeflow/VERSION.txt` (44 MB). Probado en escritorio y móvil: menú, nivel 1 superado
   y progreso guardado en el navegador. La política de Dyeflow explica la versión web (sin anuncios ni compras).
 
-- **Intro nueva** (30-10-2026): MP4 de 2520×1440 y 1440×2520 a 60 fps (generador en `Dyeflow/tools/intro/`, copia en la carpeta de marca). El vídeo de la portada usa 7:4. Dyeflow web reexportado (commit a787761) con la intro nítida, el menú vivo y la accesibilidad. **Sin subir:** falta `git push` para que salga en la web publicada.
+- **Intro nueva** (30-10-2026): MP4 de 2520×1440 y 1440×2520 a 60 fps (generador en `Dyeflow/tools/intro/`, copia en la carpeta de marca). El vídeo de la portada usa 7:4. Dyeflow web reexportado (commit a787761) con la intro nítida, el menú vivo y la accesibilidad. Subido el 30-10 y comprobado en starvinggames.com.
 
 ## Falta (la web ya está publicada)
 1. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
