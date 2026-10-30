@@ -171,7 +171,7 @@ main { min-height: 60vh; }
 .novedad h3 { margin: 4px 0 6px; }
 .novedad p { margin: 0; color: var(--texto-suave); }
 
-.video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: 3px solid var(--borde); box-shadow: 6px 6px 0 #000; }
+.video { width: 100%; aspect-ratio: 7 / 4; background: #000; border: 3px solid var(--borde); box-shadow: 6px 6px 0 #000; }
 
 /* Legal */
 .legal { width: min(820px, 100% - 32px); }

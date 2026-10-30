@@ -16,8 +16,8 @@ COPIAS = {
     # Marca
     MARCA / "google_play/starving_games_icono_512x512.png": "marca/icono_512.png",
     MARCA / "google_play/starving_games_encabezado_4096x2304.png": "marca/encabezado_4096x2304.png",
-    MARCA / "starving_games_intro_horizontal_1920x1080.mp4": "marca/intro_horizontal_1920x1080.mp4",
-    MARCA / "starving_games_intro_vertical_1080x1920.mp4": "marca/intro_vertical_1080x1920.mp4",
+    MARCA / "starving_games_intro_horizontal_2520x1440.mp4": "marca/intro_horizontal_2520x1440.mp4",
+    MARCA / "starving_games_intro_vertical_1440x2520.mp4": "marca/intro_vertical_1440x2520.mp4",
     MARCA / "textos_promocionales.md": "marca/textos_promocionales.md",
     # Dyeflow
     JUEGOS / "Dyeflow/docs/tienda/icono_512.png": "juegos/dyeflow/icono.png",

@@ -154,8 +154,8 @@ def copiar_descargas():
     d.mkdir(parents=True, exist_ok=True)
     shutil.copy2(FUENTES / "marca/icono_512.png", d / "starving-games-icono-512.png")
     shutil.copy2(FUENTES / "marca/encabezado_4096x2304.png", d / "starving-games-encabezado-4096x2304.png")
-    shutil.copy2(FUENTES / "marca/intro_horizontal_1920x1080.mp4", d / "starving-games-intro-1920x1080.mp4")
-    shutil.copy2(FUENTES / "marca/intro_vertical_1080x1920.mp4", d / "starving-games-intro-1080x1920.mp4")
+    shutil.copy2(FUENTES / "marca/intro_horizontal_2520x1440.mp4", d / "starving-games-intro-2520x1440.mp4")
+    shutil.copy2(FUENTES / "marca/intro_vertical_1440x2520.mp4", d / "starving-games-intro-1440x2520.mp4")
     for juego in C.JUEGOS:
         for nombre in sorted({n.format(lang=lang) for n in juego["imagenes"] for lang in LANGS}):
             shutil.copy2(FUENTES / "juegos" / juego["slug"] / nombre,
@@ -369,7 +369,7 @@ def p_inicio(lang):
 <section class="envoltura" id="intro" aria-labelledby="t-intro">
   <h2 id="t-intro">{T['ver_intro'][lang]}</h2>
   <video class="video" controls preload="none" playsinline poster="{raiz}img/marca/encabezado_1024.webp">
-    <source src="{raiz}descargas/starving-games-intro-1920x1080.mp4" type="video/mp4">
+    <source src="{raiz}descargas/starving-games-intro-2520x1440.mp4" type="video/mp4">
   </video>
 </section>
 """
@@ -545,8 +545,8 @@ def p_prensa(lang):
     descargas = [
         ("starving-games-icono-512.png", "Icono 512×512 (PNG)", "Icon 512×512 (PNG)"),
         ("starving-games-encabezado-4096x2304.png", "Encabezado 4096×2304 (PNG)", "Header 4096×2304 (PNG)"),
-        ("starving-games-intro-1920x1080.mp4", "Intro horizontal 1920×1080 (MP4, 10 MB)", "Landscape intro 1920×1080 (MP4, 10 MB)"),
-        ("starving-games-intro-1080x1920.mp4", "Intro vertical 1080×1920 (MP4, 10 MB)", "Portrait intro 1080×1920 (MP4, 10 MB)"),
+        ("starving-games-intro-2520x1440.mp4", "Intro horizontal 2520×1440 (MP4, 13 MB)", "Landscape intro 2520×1440 (MP4, 13 MB)"),
+        ("starving-games-intro-1440x2520.mp4", "Intro vertical 1440×2520 (MP4, 13 MB)", "Portrait intro 1440×2520 (MP4, 13 MB)"),
     ]
     lista = "".join(f'<li><a href="{raiz}descargas/{f}" download>{a if es else b}</a></li>' for f, a, b in descargas)
     capturas = []
