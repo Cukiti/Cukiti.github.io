@@ -60,25 +60,6 @@ JUEGOS = [
         "vertical": False,
         "privacidad": True,
     },
-    {
-        "slug": "coinflung",
-        "nombre": "Coinflung",
-        "estado": "concepto",
-        "tiendas": {"Steam": None, "Google Play": None},
-        "formato": {"es": "PC y móvil · 2 contra 2 · juego cruzado", "en": "PC & mobile · 2 vs 2 · cross-play"},
-        "genero": {"es": "Arena competitiva", "en": "Competitive arena"},
-        "corto": {
-            "es": "Arena 2 contra 2 donde tu munición es tu puntuación: cada disparo es una moneda que pierdes.",
-            "en": "A 2v2 arena where your ammo is your score: every shot is a coin you lose.",
-        },
-        "largo": {
-            "es": ["Cuantas más monedas llevas, más lento vas. Dispara con cabeza."],
-            "en": ["The more coins you carry, the slower you get. Shoot wisely."],
-        },
-        "imagenes": [],
-        "vertical": False,
-        "privacidad": False,
-    },
 ]
 
 ESTADOS = {
@@ -415,7 +396,7 @@ LEGAL["borrar"] = {
         ],
         "cuerpo": """
 <p>Esta página explica cómo pedir que se borren tu cuenta y tus datos de cualquier juego de
-<strong>STARVING GAMES</strong> (desarrollador de Dyeflow y Coinflung).</p>
+<strong>STARVING GAMES</strong> (desarrollador de Dyeflow).</p>
 
 <h2>1. Datos guardados en tu dispositivo</h2>
 <p>El progreso y los ajustes de nuestros juegos se guardan en tu móvil. Para borrarlos:</p>
@@ -457,7 +438,7 @@ tu cuenta de Google.</p>
         ],
         "cuerpo": """
 <p>This page explains how to request deletion of your account and data from any game by
-<strong>STARVING GAMES</strong> (developer of Dyeflow and Coinflung).</p>
+<strong>STARVING GAMES</strong> (developer of Dyeflow).</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Progress and settings in our games are stored on your phone. To delete them:</p>

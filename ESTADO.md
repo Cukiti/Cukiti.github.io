@@ -9,7 +9,7 @@
 - Responsable en las políticas: STARVING GAMES (no Cukiti).
 - Correo de contacto: developercukiti@gmail.com (puesto el 30-10-2026).
 
-- 30-10-2026: el usuario quitó de la web Lumbra, Colmadón, Castoff y GreedyTower; quedan Dyeflow y Coinflung.
+- 30-10-2026: el usuario quitó de la web Lumbra, Colmadón, Castoff y GreedyTower; quedan Dyeflow y Coinflung. Después quitó también Coinflung: solo queda Dyeflow.
 
 ## Hecho
 - Páginas en español e inglés generadas con `tools/construir.py` desde `tools/contenido.py`.

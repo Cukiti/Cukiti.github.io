@@ -147,7 +147,6 @@ main { min-height: 60vh; }
     linear-gradient(160deg, var(--morado) 0%, var(--noche-3) 55%, var(--rojo) 130%);
 }
 .sin-imagen span { font: 800 clamp(1.4rem, 4vw, 2rem) var(--pixel); color: var(--oro); text-shadow: 3px 3px 0 var(--rojo); text-transform: uppercase; }
-.sin-imagen.coinflung { background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 4px, transparent 4px 8px), linear-gradient(160deg, #3d2a10 0%, var(--noche-3) 55%, var(--oro) 160%); }
 
 /* Ficha de juego */
 .ficha { display: grid; grid-template-columns: 1.25fr 1fr; gap: 36px; align-items: start; }
