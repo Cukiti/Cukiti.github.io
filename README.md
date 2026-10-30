@@ -25,14 +25,12 @@ externos. Pensada para **GitHub Pages** (publica la carpeta `docs/`).
 
 No cambies estas rutas una vez publicadas: Google Play las tiene guardadas.
 
-## Publicar en GitHub Pages (necesita permiso del usuario)
+## Dónde está publicada
 
-`app-ads.txt` tiene que estar en la **raíz del dominio**. Por eso el repositorio debe llamarse
-`Cukiti.github.io` (web en `https://cukiti.github.io/`) o usar un dominio propio. Un repositorio con otro nombre
-quedaría en `https://cukiti.github.io/otro-nombre/` y AdMob no encontraría el archivo.
-
-1. Crear el repositorio público `Cukiti.github.io` en GitHub y subir esta carpeta.
-2. En GitHub: *Settings › Pages › Build and deployment › Deploy from a branch › main / docs*.
-3. Poner la dirección final en `SITIO` (en `tools/construir.py`) y volver a generar: así salen las etiquetas
-   para compartir en redes y el `sitemap.xml`.
-4. Con dominio propio: añadir `estatico/CNAME` con el dominio y configurar el DNS.
+- **https://starvinggames.com** (dominio comprado en Cloudflare el 30-10-2026; caduca el 30-10-2027).
+- GitHub Pages: repositorio público `Cukiti/Cukiti.github.io`, rama `main`, carpeta `/docs`. Cada `git push`
+  la actualiza en uno o dos minutos. `https://cukiti.github.io` redirige al dominio.
+- DNS en Cloudflare, en modo «solo DNS» (nube gris): cuatro registros A y cuatro AAAA de GitHub Pages en la raíz
+  y `www` como CNAME a `cukiti.github.io`. No actives el proxy naranja: GitHub no podría renovar el certificado.
+- `estatico/CNAME` le dice a GitHub qué dominio usar; no lo borres.
+- Más adelante, el servidor de juego (Oracle, Nakama) irá en un subdominio, por ejemplo `api.starvinggames.com`.

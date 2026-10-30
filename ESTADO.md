@@ -1,10 +1,10 @@
 # Web de STARVING GAMES — Estado
 
-**Fase:** publicada el 30-10-2026 en https://cukiti.github.io/ (repositorio público `Cukiti/Cukiti.github.io`, GitHub Pages desde `main/docs`).
+**Fase:** publicada el 30-10-2026 en https://starvinggames.com (dominio en Cloudflare, DNS solo DNS; GitHub Pages desde `main/docs` del repositorio público `Cukiti/Cukiti.github.io`).
 
 ## Decidido por el usuario (30-10-2026)
 - Secciones: portada, fichas de los juegos, novedades, prensa, contacto con preguntas frecuentes y políticas.
-- Alojamiento: GitHub Pages (gratis, sin mantenimiento). Oracle se deja para cuando haga falta un servidor
+- Alojamiento: GitHub Pages (gratis, sin mantenimiento) con dominio propio starvinggames.com comprado en Cloudflare. Oracle se deja para cuando haga falta un servidor
   propio (Nakama, clasificaciones, online).
 - Responsable en las políticas: STARVING GAMES (no Cukiti).
 - Correo de contacto: developercukiti@gmail.com (puesto el 30-10-2026).
