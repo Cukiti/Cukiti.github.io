@@ -44,16 +44,18 @@ JUEGOS = [
             "es": [
                 "Dibuja túneles con el dedo y deja que la gravedad haga el resto: el rojo y el azul se juntan en morado, "
                 "el amarillo y el azul en verde, y el barro lo estropea todo. Cada vaso pide su color.",
-                "22 niveles con compuertas, desagües y charcas escondidas, un modo sin fin con oleadas y un reto del día "
-                "con el mismo mapa para todo el mundo.",
+                "26 niveles con grifos, compuertas, desagües, lava que se vuelve roca y tres gemas escondidas en cada uno; "
+                "un modo sin fin con oleadas y herramientas, y un reto del día con el mismo mapa para todo el mundo. "
+                "Gana gotas y logros para ponerles gorros a los vasos y cambiar la cueva, los tubos y la estela del dedo.",
                 "Será gratis. Los anuncios son siempre opcionales: solo ves uno si quieres una pista o una vida extra. "
                 "Nunca entre niveles.",
             ],
             "en": [
                 "Draw tunnels with your finger and let gravity do the rest: red and blue blend into purple, yellow and "
                 "blue into green, and mud ruins everything. Every jar wants its own color.",
-                "22 levels with gates, drains and hidden pools, an endless mode with waves and a daily challenge with "
-                "the same map for everyone.",
+                "26 levels with taps, gates, drains, lava that turns to rock and three hidden gems in each one; an endless "
+                "mode with waves and tools, and a daily challenge with the same map for everyone. Earn drops and "
+                "achievements to put hats on your jars and change the cave, the pipes and your finger trail.",
                 "It will be free. Ads are always optional: you only watch one if you want a hint or an extra life. "
                 "Never between levels.",
             ],
@@ -76,12 +78,25 @@ ESTADOS = {
 
 NOVEDADES = [
     {
+        "fecha": "2026-10-31",
+        "titulo": {"es": "Dyeflow: lava, gemas y cosméticos", "en": "Dyeflow: lava, gems and cosmetics"},
+        "texto": {
+            "es": "Ya son 26 niveles. Llega la lava, que se vuelve roca al tocar un color; cada nivel esconde tres gemas "
+                  "que dan las estrellas; el modo sin fin trae herramientas como la bomba y la esponja; y con gotas y "
+                  "12 logros puedes ponerles gorros a los vasos y cambiar la cueva. Pruébalo aquí, en el navegador.",
+            "en": "Now with 26 levels. Lava arrives and turns to rock when it touches a color; every level hides three "
+                  "gems that give the stars; endless mode brings tools like the bomb and the sponge; and with drops and "
+                  "12 achievements you can put hats on your jars and change the cave. Try it here, in your browser.",
+        },
+        "juego": "dyeflow",
+    },
+    {
         "fecha": "2026-10-30",
         "titulo": {"es": "Juega a Dyeflow en el navegador", "en": "Play Dyeflow in your browser"},
         "texto": {
-            "es": "Dyeflow ya se puede jugar entero en la web, gratis y sin anuncios: los 22 niveles, el modo sin fin "
+            "es": "Dyeflow ya se puede jugar entero en la web, gratis y sin anuncios: todos los niveles, el modo sin fin "
                   "y el reto del día. En el PC con el ratón y en el móvil con el dedo.",
-            "en": "Dyeflow can now be played in full on the web, free and ad-free: all 22 levels, endless mode and the "
+            "en": "Dyeflow can now be played in full on the web, free and ad-free: every level, endless mode and the "
                   "daily challenge. With a mouse on PC or your finger on mobile.",
         },
         "juego": "dyeflow",

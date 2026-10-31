@@ -32,6 +32,8 @@
 
 - **Intro nueva** (30-10-2026): MP4 de 2520×1440 y 1440×2520 a 60 fps (generador en `Dyeflow/tools/intro/`, copia en la carpeta de marca). El vídeo de la portada usa 7:4. Dyeflow web reexportado (commit a787761) con la intro nítida, el menú vivo y la accesibilidad. Subido el 30-10 y comprobado en starvinggames.com.
 
+- **31-10-2026:** Dyeflow web reexportado (commit e11c41f: 26 niveles, lava, gemas, power-ups y cosméticos); ficha y novedad nueva «lava, gemas y cosméticos». Probado en local (menú y cosméticos) y subido.
+
 ## Falta (la web ya está publicada)
 1. **ID de editor de AdMob** → quitar la almohadilla de la última línea de `estatico/app-ads.txt`.
 2. Revisar los textos legales (los escribió Claude; no son asesoría legal). No hay ley aplicable ni dirección
