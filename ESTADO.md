@@ -47,6 +47,8 @@ La política describe cómo funcionará Dyeflow con anuncios; el juego tiene que
 - Internet solo para anuncios y compra; sin analítica propia.
 Si algo de esto cambia, hay que cambiar la política antes de publicar la actualización.
 
+- **10-11-2026:** ficha de Greedy Tower (en desarrollo), política de privacidad propia, términos con clasificaciones y página de borrado que distingue el apodo y las alturas guardadas en el servidor. Capturas verticales del juego.
+
 ## Más adelante
 - Reto del día y clasificaciones en la web, página para apuntarse a las pruebas cerradas.
 - Políticas propias de cada juego cuando se publique.

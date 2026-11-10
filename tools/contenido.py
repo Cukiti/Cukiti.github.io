@@ -65,6 +65,34 @@ JUEGOS = [
         "privacidad": True,
         "web": True,  # se juega en la ficha; exportar con tools/exportar_juego_web.py
     },
+    {
+        "slug": "greedytower",
+        "nombre": "Greedy Tower",
+        "estado": "desarrollo",
+        "tiendas": {"Google Play": None},
+        "formato": {"es": "Móvil · vertical · un jugador", "en": "Mobile · portrait · single player"},
+        "genero": {"es": "Apilar y arriesgar", "en": "Stack and risk"},
+        "corto": {
+            "es": "Apila fichas, arriesga el dinero y cobra antes de que la torre se caiga.",
+            "en": "Stack pieces, risk the money and cash out before the tower falls.",
+        },
+        "largo": {
+            "es": [
+                "Cada ficha hace crecer la torre y suma dinero, pero la pila es física: se tambalea, y un mal golpe lo tira todo. Toca para soltarla. Si encaja, subes. Si se sale, se cae.",
+                "Cuando el riesgo apriete, cobra. Lo asegurado pasa al banco; lo pendiente se pierde si la torre se derrumba. En el taller, ese dinero compra mejoras de ingresos, de estabilidad y de tiempo.",
+                "Geo usa fichas geométricas, etapas con suelo nuevo y la luna a 50 metros. Zoo, que se abre al llegar a la luna, apila criaturas que caen cada una a su manera. Hay clasificación mundial y semanal con el apodo que elijas. Sin cuenta.",
+            ],
+            "en": [
+                "Every piece grows the tower and adds money, but the stack is physical: it wobbles, and one bad drop brings it down. Tap to drop. Land it and you climb. Miss and it falls.",
+                "When the risk gets tight, cash out. What's banked stays; what's still pending is lost if the tower collapses. In the workshop, that money buys income, stability and time upgrades.",
+                "Geo uses geometric pieces, stages with a new floor and the moon at 50 meters. Zoo, which opens when you reach the moon, stacks creatures that each fall their own way. World and weekly leaderboards use a nickname you choose. No account.",
+            ],
+        },
+        "imagenes": ["1.png", "2.png", "3.png", "4.png"],
+        "vertical": True,
+        "privacidad": True,
+        "web": False,
+    },
 ]
 
 ESTADOS = {
@@ -77,6 +105,17 @@ ESTADOS = {
 # --- Novedades (la más reciente arriba) -------------------------------------
 
 NOVEDADES = [
+    {
+        "fecha": "2026-11-10",
+        "titulo": {"es": "Greedy Tower: apila, arriesga y cobra", "en": "Greedy Tower: stack, risk and cash out"},
+        "texto": {
+            "es": "Greedy Tower entra en la web del estudio. Es un juego de apilar en vertical: la torre suma dinero y se tambalea, y entre partida y partida el taller guarda lo cobrado. "
+                  "La política de privacidad y los términos de uso ya están publicados.",
+            "en": "Greedy Tower joins the studio site. It's a portrait stacking game: the tower earns money and wobbles, and between runs the workshop keeps what you cashed out. "
+                  "Its privacy policy and the terms of use are now published.",
+        },
+        "juego": "greedytower",
+    },
     {
         "fecha": "2026-10-31",
         "titulo": {"es": "Dyeflow: lava, gemas y cosméticos", "en": "Dyeflow: lava, gems and cosmetics"},
@@ -283,6 +322,128 @@ we will update this page before that update ships and change the date above.</p>
     },
 }
 
+LEGAL["greedytower_privacidad"] = {
+    "es": {
+        "titulo": "Política de privacidad de Greedy Tower",
+        "actualizado": "10 de noviembre de 2026",
+        "resumen": [
+            "Se juega sin cuenta. El progreso y los ajustes se quedan en tu dispositivo.",
+            "Si pones un apodo, publicamos tu altura en la clasificación con un identificador anónimo.",
+            "No pedimos nombre, correo ni teléfono, y no vendemos datos.",
+            "Hoy no hay anuncios ni compras. Si eso cambia, actualizaremos esta página antes.",
+        ],
+        "cuerpo": """
+<h2>Quiénes somos</h2>
+<p>Greedy Tower es un juego de apilar para un jugador de <strong>STARVING GAMES</strong>, un estudio independiente.
+Para cualquier duda sobre privacidad, escríbenos a {CORREO}. Los términos de uso están en
+<a href="{URL_TERMINOS}">esta página</a>.</p>
+
+<h2>Lo que se guarda en tu dispositivo</h2>
+<p>El progreso del taller (dinero, mejoras y récords), tus ajustes (sonido, idioma y el resto) y un identificador
+anónimo que crea el propio juego. Ese identificador no es tu cuenta de Google ni el identificador de publicidad.
+Se borra al desinstalar el juego o al borrar sus datos desde los ajustes de Android.</p>
+
+<h2>Clasificación</h2>
+<p>La clasificación es opcional. El juego se puede terminar sin ella. Solo si eliges un apodo, y solo cuando hay
+un récord que enviar, mandamos a nuestro servidor:</p>
+<ul>
+<li>el apodo (de 3 a 12 letras, números o «_»);</li>
+<li>el identificador anónimo;</li>
+<li>la altura de la partida de Geo, en centímetros, y la etapa alcanzada.</li>
+</ul>
+<p>Otros jugadores ven el apodo, la altura y la etapa en las listas mundial y semanal. No ven el identificador.
+Rechazamos los apodos que no cumplen las normas. Puedes cambiar el apodo en los ajustes del juego.</p>
+<p>Esos datos los guarda <strong>Supabase</strong> (procesador, servidores en Estados Unidos) solo para hacer
+funcionar la clasificación. No los vendemos ni los usamos para publicidad. Supabase los trata según su
+<a href="https://supabase.com/privacy">política de privacidad</a>. El envío va cifrado (HTTPS). Sin conexión,
+el récord espera en el dispositivo y se manda al volver a tener red.</p>
+
+<h2>Lo que no recogemos</h2>
+<ul>
+<li>No pedimos cuenta, nombre real, correo ni teléfono.</li>
+<li>No usamos el identificador de publicidad, ni la ubicación, ni los contactos, la cámara, el micrófono o las fotos.</li>
+<li>Hoy el juego no tiene anuncios ni compras. No hay analítica propia.</li>
+</ul>
+
+<h2>Google Play</h2>
+<p>El juego se distribuye en Google Play. Google puede recoger datos de fallos y de rendimiento de la app
+(Android vitals) según su <a href="{GOOGLE_PRIV}">política de privacidad</a>. Esos datos no nos llegan a nosotros
+como un informe con tu identidad.</p>
+
+<h2>Público</h2>
+<p>Greedy Tower está pensado para personas de 13 años o más. No está dirigido a menores de 13.</p>
+
+<h2>Borrar tus datos</h2>
+<p>Desinstalar el juego borra lo que hay en el dispositivo, incluido el identificador anónimo. Para borrar también
+el apodo y las alturas del servidor, escribe a {CORREO} con el asunto <strong>«Borrar mis datos – Greedy Tower»</strong>
+y el apodo. Lo haremos en un plazo máximo de 30 días. Los pasos están en <a href="{URL_BORRAR}">Borrar tus datos</a>.</p>
+
+<h2>Qué puede cambiar</h2>
+<p>Antes de añadir un anuncio opcional, compras de cosméticos, inicio de sesión con Google Play Games o el envío
+de datos de uso, actualizaremos esta página y la fecha de arriba. Nada de eso está en el juego hoy.</p>
+""",
+    },
+    "en": {
+        "titulo": "Greedy Tower Privacy Policy",
+        "actualizado": "November 10, 2026",
+        "resumen": [
+            "You play without an account. Progress and settings stay on your device.",
+            "If you set a nickname, we publish your height on the leaderboard with an anonymous identifier.",
+            "We don't ask for your name, email or phone number, and we don't sell data.",
+            "There are no ads or purchases today. If that changes, we will update this page first.",
+        ],
+        "cuerpo": """
+<h2>Who we are</h2>
+<p>Greedy Tower is a single-player stacking game from <strong>STARVING GAMES</strong>, an independent studio.
+For any privacy question, email {CORREO}. The terms of use are on <a href="{URL_TERMINOS}">this page</a>.</p>
+
+<h2>What stays on your device</h2>
+<p>Workshop progress (money, upgrades and records), your settings (sound, language and the rest) and an anonymous
+identifier created by the game itself. That identifier is not your Google account and not the advertising ID.
+It is deleted when you uninstall the game or clear its data in Android settings.</p>
+
+<h2>Leaderboard</h2>
+<p>The leaderboard is optional. You can finish the game without it. Only if you choose a nickname, and only when
+there is a record to send, we send our server:</p>
+<ul>
+<li>the nickname (3 to 12 letters, numbers or "_");</li>
+<li>the anonymous identifier;</li>
+<li>the Geo run's height, in centimeters, and the stage reached.</li>
+</ul>
+<p>Other players see the nickname, height and stage on the world and weekly lists. They do not see the identifier.
+We reject nicknames that break the rules. You can change the nickname in the game's settings.</p>
+<p>That data is stored by <strong>Supabase</strong> (our processor, servers in the United States) only to run the
+leaderboard. We don't sell it and we don't use it for advertising. Supabase handles it under its
+<a href="https://supabase.com/privacy">privacy policy</a>. The transfer is encrypted (HTTPS). Offline, the record
+waits on the device and is sent when you are back online.</p>
+
+<h2>What we don't collect</h2>
+<ul>
+<li>We don't ask for an account, your real name, email or phone number.</li>
+<li>We don't use the advertising ID, location, contacts, camera, microphone or photos.</li>
+<li>The game has no ads and no purchases today. There is no analytics of our own.</li>
+</ul>
+
+<h2>Google Play</h2>
+<p>The game is distributed on Google Play. Google may collect crash and performance data for the app (Android
+vitals) under its <a href="{GOOGLE_PRIV}">privacy policy</a>. That data does not reach us as a report tied to
+your identity.</p>
+
+<h2>Audience</h2>
+<p>Greedy Tower is intended for people aged 13 and over. It is not directed at children under 13.</p>
+
+<h2>Deleting your data</h2>
+<p>Uninstalling the game deletes what is on the device, including the anonymous identifier. To also delete the
+nickname and heights from the server, email {CORREO} with the subject <strong>"Delete my data – Greedy Tower"</strong>
+and the nickname. We will do it within 30 days. The steps are in <a href="{URL_BORRAR}">Delete your data</a>.</p>
+
+<h2>What may change</h2>
+<p>Before we add an optional ad, cosmetic purchases, Google Play Games sign-in or usage-data sharing, we will
+update this page and the date above. None of that is in the game today.</p>
+""",
+    },
+}
+
 LEGAL["privacidad"] = {
     "es": {
         "titulo": "Política de privacidad de STARVING GAMES",
@@ -354,6 +515,7 @@ matches…). Before a game is released in a store, its policy is listed here:</p
 LEGAL["terminos"] = {
     "es": {
         "titulo": "Términos de uso",
+        "actualizado": "10 de noviembre de 2026",
         "resumen": [
             "Puedes jugar a nuestros juegos para uso personal.",
             "Las compras se hacen y se reembolsan a través de la tienda (Google Play o Steam).",
@@ -379,6 +541,11 @@ describe el juego; si un anuncio falla, puedes volver a intentarlo. Más detalle
 <p>En los juegos con partidas o salas online no se permite hacer trampas, aprovechar errores para perjudicar a
 otros, suplantar a nadie ni usar nombres o mensajes ofensivos. Podemos suspender a quien lo haga.</p>
 
+<h2>Clasificaciones</h2>
+<p>Si un juego tiene clasificación, el apodo que elijas se muestra a otros jugadores junto con tu marca. No uses
+nombres ofensivos, de otras personas o que suplanten a nadie. Podemos quitar un apodo o una marca, y rechazar
+los que no cumplan estas normas.</p>
+
 <h2>Sin garantías</h2>
 <p>Hacemos los juegos con cariño y los mantenemos lo mejor que podemos, pero se ofrecen «tal cual». Podemos
 cambiar, actualizar o retirar contenido. En la medida en que la ley lo permita, no respondemos de daños
@@ -390,6 +557,7 @@ indirectos por el uso de los juegos; nada de esto limita los derechos que te da 
     },
     "en": {
         "titulo": "Terms of use",
+        "actualizado": "November 10, 2026",
         "resumen": [
             "You can play our games for personal use.",
             "Purchases are made and refunded through the store (Google Play or Steam).",
@@ -414,6 +582,11 @@ can try again. More details in <a href="{URL_ANUNCIOS}">Ads</a>.</p>
 <p>In games with online matches or rooms, cheating, abusing bugs to harm others, impersonating anyone or using
 offensive names or messages is not allowed. We may suspend players who do.</p>
 
+<h2>Leaderboards</h2>
+<p>If a game has a leaderboard, the nickname you choose is shown to other players along with your score. Don't use
+offensive names, someone else's name, or a name that impersonates anyone. We may remove a nickname or a score,
+and reject those that break these rules.</p>
+
 <h2>No warranty</h2>
 <p>We make our games with care and maintain them as best we can, but they are provided "as is". We may change,
 update or remove content. To the extent permitted by law, we are not liable for indirect damages from using the
@@ -428,23 +601,26 @@ games; nothing here limits your statutory consumer rights.</p>
 LEGAL["borrar"] = {
     "es": {
         "titulo": "Borrar tus datos",
+        "actualizado": "10 de noviembre de 2026",
         "resumen": [
-            "Vale para todos los juegos de STARVING GAMES, incluido Dyeflow.",
+            "Vale para todos los juegos de STARVING GAMES, incluidos Dyeflow y Greedy Tower.",
             "Si el juego no tiene cuenta, basta con desinstalarlo.",
             "Si tiene cuenta u online, escríbenos y lo borramos en 30 días como mucho.",
         ],
         "cuerpo": """
 <p>Esta página explica cómo pedir que se borren tu cuenta y tus datos de cualquier juego de
-<strong>STARVING GAMES</strong> (desarrollador de Dyeflow).</p>
+<strong>STARVING GAMES</strong> (desarrollador de Dyeflow y Greedy Tower).</p>
 
 <h2>1. Datos guardados en tu dispositivo</h2>
 <p>El progreso y los ajustes de nuestros juegos se guardan en tu móvil. Para borrarlos:</p>
 <ol>
 <li>Abre <em>Ajustes › Aplicaciones</em> en Android.</li>
-<li>Elige el juego (por ejemplo, Dyeflow).</li>
+<li>Elige el juego (por ejemplo, Dyeflow o Greedy Tower).</li>
 <li>Pulsa <em>Almacenamiento › Borrar datos</em>, o desinstala el juego.</li>
 </ol>
-<p>Hoy ninguno de nuestros juegos publicados guarda datos tuyos en nuestros servidores, así que con esto basta.</p>
+<p>Dyeflow no guarda datos tuyos en nuestros servidores: con borrar los del dispositivo basta.</p>
+<p>Greedy Tower, si pusiste un apodo, guarda en nuestro servidor ese apodo, un identificador anónimo y las alturas
+de tus partidas de Geo. Para borrarlos sigue el paso 2 e indica el apodo.</p>
 
 <h2>2. Cuenta o datos online</h2>
 <p>Si un juego tiene cuenta, partidas online, salas o clasificaciones, puedes pedir que borremos todo:</p>
@@ -470,23 +646,26 @@ tu cuenta de Google.</p>
     },
     "en": {
         "titulo": "Delete your data",
+        "actualizado": "November 10, 2026",
         "resumen": [
-            "This applies to every STARVING GAMES game, including Dyeflow.",
+            "This applies to every STARVING GAMES game, including Dyeflow and Greedy Tower.",
             "If the game has no account, uninstalling it is enough.",
             "If it has an account or online play, email us and we'll delete it within 30 days.",
         ],
         "cuerpo": """
 <p>This page explains how to request deletion of your account and data from any game by
-<strong>STARVING GAMES</strong> (developer of Dyeflow).</p>
+<strong>STARVING GAMES</strong> (developer of Dyeflow and Greedy Tower).</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Progress and settings in our games are stored on your phone. To delete them:</p>
 <ol>
 <li>Open <em>Settings › Apps</em> on Android.</li>
-<li>Choose the game (for example, Dyeflow).</li>
+<li>Choose the game (for example, Dyeflow or Greedy Tower).</li>
 <li>Tap <em>Storage › Clear data</em>, or uninstall the game.</li>
 </ol>
-<p>Right now none of our released games keep your data on our servers, so this is all you need.</p>
+<p>Dyeflow keeps none of your data on our servers, so clearing the device is enough.</p>
+<p>Greedy Tower, if you set a nickname, stores that nickname, an anonymous identifier and your Geo heights on our
+server. To delete them, follow step 2 and include the nickname.</p>
 
 <h2>2. Account or online data</h2>
 <p>If a game has an account, online matches, rooms or leaderboards, you can ask us to delete everything:</p>
@@ -592,7 +771,8 @@ FAQ = {
          "Abre los ajustes del juego y pulsa «Restaurar compras» con la misma cuenta de Google Play. Si no se "
          "arregla, escríbenos con la fecha de la compra."),
         ("¿Puedo jugar sin conexión?",
-         "Sí. Nuestros juegos para un jugador funcionan sin internet; solo los anuncios y las compras lo necesitan."),
+         "Sí. La partida funciona sin internet. Solo los anuncios, las compras y, en Greedy Tower, publicar la "
+         "clasificación lo necesitan. Sin conexión, la marca espera y se envía después."),
         ("¿Cómo borro mis datos?", "Sigue los pasos de <a href=\"{URL_BORRAR}\">Borrar tus datos</a>."),
         ("He encontrado un error.",
          "¡Gracias! Escríbenos contando el juego, tu modelo de móvil y qué pasó. Una captura ayuda mucho."),
@@ -605,7 +785,8 @@ FAQ = {
          "Open the game's settings and tap \"Restore purchases\" with the same Google Play account. If that doesn't "
          "fix it, email us with the purchase date."),
         ("Can I play offline?",
-         "Yes. Our single-player games work without internet; only ads and purchases need it."),
+         "Yes. A run works without internet. Only ads, purchases and, in Greedy Tower, publishing a leaderboard "
+         "score need it. Offline, the score waits and is sent later."),
         ("How do I delete my data?", "Follow the steps in <a href=\"{URL_BORRAR}\">Delete your data</a>."),
         ("I found a bug.",
          "Thank you! Email us with the game, your phone model and what happened. A screenshot helps a lot."),

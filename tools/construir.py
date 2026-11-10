@@ -328,6 +328,7 @@ def rellenar_legal(texto, lang, ruta):
         "{GOOGLE_SOCIOS}": C.GOOGLE_SOCIOS,
         "{GOOGLE_ANUNCIOS}": C.GOOGLE_ANUNCIOS,
         "{GITHUB_PRIV}": C.GITHUB_PRIV,
+        "{URL_TERMINOS}": url("terminos", lang, ruta),
         "{LISTA_POLITICAS}": f'<ul>{"".join(politicas)}</ul>',
         "{LISTA_ANUNCIOS}": f'<ul>{"".join(anuncios)}</ul>',
     }
@@ -482,9 +483,10 @@ def p_legal_doc(pid, clave, lang):
     ruta = RUTAS[pid][LANGS.index(lang)]
     doc = C.LEGAL[clave][lang]
     resumen = "".join(f"<li>{esc(r)}</li>" for r in doc["resumen"])
+    fecha = doc.get("actualizado", C.ACTUALIZADO[lang])
     cuerpo = f"""<article class="envoltura legal">
   <h1>{esc(doc['titulo'])}</h1>
-  <p class="fecha">{T['actualizado'][lang]}: {C.ACTUALIZADO[lang]}</p>
+  <p class="fecha">{T['actualizado'][lang]}: {fecha}</p>
   <aside class="resumen"><h2>{T['resumen'][lang]}</h2><ul>{resumen}</ul></aside>
   {rellenar_legal(doc['cuerpo'], lang, ruta)}
 </article>"""

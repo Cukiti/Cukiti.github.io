@@ -20,6 +20,7 @@ externos. Pensada para **GitHub Pages** (publica la carpeta `docs/`).
 | Página | Español | Inglés |
 |---|---|---|
 | Privacidad de Dyeflow (la que pide Google Play) | `/juegos/dyeflow/privacidad/` | `/en/games/dyeflow/privacy/` |
+| Privacidad de Greedy Tower (la que pide Google Play) | `/juegos/greedytower/privacidad/` | `/en/games/greedytower/privacy/` |
 | Borrar tus datos (la que pide Google Play) | `/legal/borrar-datos/` | `/en/legal/delete-data/` |
 | Privacidad general | `/legal/privacidad/` | `/en/legal/privacy/` |
 | Términos | `/legal/terminos/` | `/en/legal/terms/` |
